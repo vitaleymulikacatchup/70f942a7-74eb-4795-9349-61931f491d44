@@ -46,18 +46,18 @@ export default function LandingPage() {
           description="Empowering the next generation of tech innovators through hands-on coding, robotics, and digital creativity programs designed for children ages 7-14."
           tag="Innovation in Education"
           tagIcon={Sparkles}
-          background={{ variant: "floatingGradient" }}
+          background={{ variant: "gradient-bars" }}
           imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/a-vibrant-it-classroom-with-diverse-chil-1772709257146-ac3eed30.png"
           imageAlt="IT classroom with students coding"
           mediaAnimation="slide-up"
           testimonials={[
             {
               name: "Emma Johnson",              handle: "Student, Grade 5",              testimonial: "I never thought coding would be this fun! I created my first app and my teacher helped me understand every step.",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-confident-10-year-old-girl-1772709257401-32087d6a.png?_wi=1",              imageAlt: "Emma Johnson"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-confident-10-year-old-girl-1772709257401-32087d6a.png",              imageAlt: "Emma Johnson"
             },
             {
               name: "Michael Chen",              handle: "Student, Grade 6",              testimonial: "The robotics class is amazing! Building robots taught me problem-solving skills I use everywhere now.",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-enthusiastic-12-year-old-b-1772709256460-1c2c7313.png?_wi=1",              imageAlt: "Michael Chen"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-enthusiastic-12-year-old-b-1772709256460-1c2c7313.png",              imageAlt: "Michael Chen"
             }
           ]}
           buttons={[
@@ -116,10 +116,10 @@ export default function LandingPage() {
           tagIcon={Star}
           testimonials={[
             {
-              id: "1",              name: "Sofia Martinez",              handle: "Grade 5 Student",              testimonial: "I came in not knowing anything about coding, and now I've built my own website! The teachers make it so easy to understand.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-confident-10-year-old-girl-1772709257401-32087d6a.png?_wi=2",              imageAlt: "Sofia Martinez"
+              id: "1",              name: "Sofia Martinez",              handle: "Grade 5 Student",              testimonial: "I came in not knowing anything about coding, and now I've built my own website! The teachers make it so easy to understand.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-confident-10-year-old-girl-1772709257401-32087d6a.png",              imageAlt: "Sofia Martinez"
             },
             {
-              id: "2",              name: "David Park",              handle: "Grade 6 Student",              testimonial: "The robotics competition we did was incredible. I learned teamwork and problem-solving that helps in school too.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-enthusiastic-12-year-old-b-1772709256460-1c2c7313.png?_wi=2",              imageAlt: "David Park"
+              id: "2",              name: "David Park",              handle: "Grade 6 Student",              testimonial: "The robotics competition we did was incredible. I learned teamwork and problem-solving that helps in school too.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-enthusiastic-12-year-old-b-1772709256460-1c2c7313.png",              imageAlt: "David Park"
             },
             {
               id: "3",              name: "Jessica Ahmed",              handle: "Grade 4 Student",              testimonial: "I love that I get to be creative while learning programming. My game idea actually works!",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3A47KqSdGj7sEG8mcGU4TIVm5ml/portrait-of-a-bright-9-year-old-girl-wit-1772709256937-8cc7ba88.png",              imageAlt: "Jessica Ahmed"
@@ -163,7 +163,7 @@ export default function LandingPage() {
           title="Ready to Transform Your Child's Future?"
           description="Join Child IT-shnik today and watch your child discover the power of technology. Our expert instructors and supportive community create the perfect environment for learning and growth."
           tagIcon={Rocket}
-          background={{ variant: "floatingGradient" }}
+          background={{ variant: "gradient-bars" }}
           useInvertedBackground={true}
           inputPlaceholder="Enter your email address"
           buttonText="Enroll Today"
